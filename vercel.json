@@ -1,0 +1,32 @@
+{
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/admin/",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/admin/index.html",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/admin/panel",
+      "destination": "/admin-panel.html"
+    },
+    {
+      "source": "/admin/panel.html",
+      "destination": "/admin-panel.html"
+    },
+    {
+      "source": "/admin/trash",
+      "destination": "/admin-trash.html"
+    },
+    {
+      "source": "/admin/trash/",
+      "destination": "/admin-trash.html"
+    }
+  ]
+}

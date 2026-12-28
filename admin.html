@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>Вход в панель — name Автосервис</title>
+  <link rel="icon" type="image/jpeg" href="/favicon.jpg?v=20261229-1">
+  <link rel="stylesheet" href="/styles.css?v=20261225-8">
+  <link rel="stylesheet" href="/header.css?v=20261218-8">
+  <link rel="stylesheet" href="/glass-surfaces.css?v=20261218-8">
+  <link rel="stylesheet" href="/admin.css?v=20261227-demo-2">
+  <script src="/header.js?v=20261218-8" defer></script>
+  <script src="/glass.js?v=20261218-8" defer></script>
+  <script src="/admin-auth.js?v=20261227-demo-2" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="site-layout">
+    <header class="glass-header" id="site-header">
+      <div class="gh-bar" data-glass>
+        <a class="brand gh-brand" href="/index.html#top" aria-label="На главную">
+          <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 21.5h22l-1.6-7.1a3 3 0 0 0-2.9-2.3H9.5a3 3 0 0 0-2.9 2.3L5 21.5Z"/><path d="M8 21.5v2.2m16-2.2v2.2M9.5 17.1h13M11 25h10"/></svg></span>
+          <span class="brand-copy"><strong>name</strong><small>АВТОСЕРВИС</small></span>
+        </a>
+        <nav class="gh-nav" aria-label="Основная навигация">
+          <a href="/services.html">Услуги</a>
+          <a href="/index.html#booking">Запись</a>
+          <a href="/index.html#contacts">Контакты</a>
+        </nav>
+        <a class="gh-phone" href="/index.html#contacts" aria-label="Контактный телефон">
+          <span class="gh-phone-dot" aria-hidden="true"></span>
+          <span class="gh-phone-text">+7 (___) ___-__-__</span>
+        </a>
+        <button class="gh-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="gh-sheet"><span></span><span></span></button>
+      </div>
+      <div class="gh-sheet" id="gh-sheet" data-glass hidden>
+        <a href="/services.html">Услуги<i aria-hidden="true">›</i></a>
+        <a href="/index.html#booking">Запись<i aria-hidden="true">›</i></a>
+        <a href="/index.html#contacts">Контакты<i aria-hidden="true">›</i></a>
+      </div>
+    </header>
+
+    <main class="admin-login-wrap wrap" id="top">
+      <section class="admin-login-card glass-card" data-glass>
+        <div class="eyebrow"><span class="eyebrow-line"></span> ДОСТУП ВЛАДЕЛЬЦЕВ</div>
+        <h1>Вход в <span>панель заявок.</span></h1>
+        <p>Закрытая страница для уполномоченных пользователей. Регистрация на сайте отключена.</p>
+        <form id="demo-admin-login" class="admin-login-form" autocomplete="on">
+          <label class="field"><span>Логин</span><input name="username" type="text" autocomplete="username" placeholder="Логин владельца" required maxlength="40"></label>
+          <label class="field"><span>Пароль</span><input name="password" type="password" autocomplete="current-password" placeholder="Пароль" required maxlength="128"></label>
+          <div class="admin-notice error" id="login-error" role="alert" hidden>Неверный логин или пароль.</div>
+          <button class="button button-primary submit-button" type="submit">Войти <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="demo-login-hint">Демо-доступ: логин <strong>123</strong> · пароль <strong>123</strong>. Это не защищённая авторизация: проверка выполняется в браузере.</div>
+        <a class="admin-back-link" href="/index.html">← Вернуться на сайт</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-main">
+        <a class="brand brand-footer" href="/index.html#top"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 21.5h22l-1.6-7.1a3 3 0 0 0-2.9-2.3H9.5a3 3 0 0 0-2.9 2.3L5 21.5Z"/><path d="M8 21.5v2.2m16-2.2v2.2M9.5 17.1h13M11 25h10"/></svg></span><span class="brand-copy"><strong>name</strong><small>АВТОСЕРВИС</small></span></a>
+        <p>Забота об автомобиле начинается с правильного сервиса.</p>
+        <div class="footer-links"><a href="/privacy.html">Политика конфиденциальности</a><a href="/consent.html">Согласие на обработку данных</a><a href="/terms.html">Условия записи</a></div>
+      </div>
+      <div class="wrap footer-bottom"><span>© 2026 name АВТОСЕРВИС</span><span>Демонстрационная HTML-версия</span></div>
+    </footer>
+  </div>
+</body>
+</html>
